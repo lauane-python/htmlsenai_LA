@@ -1,15 +1,18 @@
 {
-  "dependencies": {
-    "express": "^5.1.0"
-  },
-  "name": "programacaosenai",
+  "name": "back_end",
   "version": "1.0.0",
-  "description": "Atividade de Projetos, com Front e Back",
+  "description": "Atividade de Projetos junto com Front e Back",
   "main": "server.js",
-  "devDependencies": {},
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "author": "Lauane Pasquini Ribeiro",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.11"
+  }
 }
